@@ -1,0 +1,10 @@
+{
+  "name": "bodhisattva-skills",
+  "description": "Free skills that see developer suffering and offer wisdom. Loop detection, scope guarding, and dead code cleanup for AI-assisted development.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Owen Chen"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "loop-detection", "scope-guard", "dead-code", "developer-productivity", "ai-coding", "claude-code", "free"]
+}
